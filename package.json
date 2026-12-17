@@ -1,0 +1,16 @@
+{
+  "name": "cyber-world",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create cyber-world-db",
+    "db:migrate:local": "wrangler d1 migrations apply cyber-world-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply cyber-world-db --remote"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

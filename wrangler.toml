@@ -1,0 +1,23 @@
+name = "cyber-world"
+main = "src/index.js"
+compatibility_date = "2026-12-17"
+workers_dev = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cyber-world-db"
+database_id = "b3600a0e-1182-4205-82c1-9441daaed95a"
+migrations_dir = "migrations"
+
+[vars]
+SITE_NAME = "CYBER WORLD"
+
+# Phase 3 image storage. R2 尚未开通（开通可能需绑卡），当前部署未绑 MEDIA_BUCKET，图片上传暂不可用；开通 R2 后取消下面注释重新部署即可。
+# [[r2_buckets]]
+# binding = "MEDIA_BUCKET"
+# bucket_name = "cyber-world-media"

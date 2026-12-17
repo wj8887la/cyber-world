@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="CYBER WORLD — 探索数字边界，连接赛博世界。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CYBER WORLD｜赛博社区">
+  <meta property="og:description" content="打破现实边界，连接数字灵魂。探索、创造、分享你的赛博世界。">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="CYBER WORLD｜赛博社区">
+  <meta name="twitter:description" content="探索数字边界，连接赛博世界。">
+  <title>CYBER WORLD｜赛博社区</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">C</span><span>CYBER<span class="accent"> WORLD</span><small>NEON COMMUNITY / 2077</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="打开菜单">☰</button>
+    <nav id="nav"><a href="#search">站内搜索</a><a href="#feed">社区广场</a><a href="#activities">活动中心</a><a href="#shop">积分商城</a><a href="#about">关于我们</a><button class="nav-btn" id="authButton">登录 / 注册</button></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-grid"></div><div class="hero-content">
+        <div class="eyebrow"><i></i> SYSTEM ONLINE · WELCOME TO THE FUTURE</div>
+        <h1>进入你的<br><span>赛博世界</span></h1>
+        <p>打破现实边界，连接数字灵魂。这里是思想、创意与未来科技交汇的地方。</p>
+        <div class="hero-actions"><a class="button primary" href="#feed">进入社区 <b>↗</b></a><button class="button ghost" id="heroAuth">创建身份</button></div>
+        <div class="hero-stats"><div><strong>01</strong><small>OPEN WORLD</small></div><div><strong>∞</strong><small>POSSIBILITIES</small></div><div><strong>24/7</strong><small>ONLINE</small></div></div>
+      </div>
+      <div class="orb-wrap"><div class="orb"><div class="orb-core"></div><span class="orbit orbit-a"></span><span class="orbit orbit-b"></span><span class="orbit orbit-c"></span></div><div class="orb-label">CYBER<br>SPACE <b>✦</b></div></div>
+      <div class="hero-code">CW_SYS // 001<br>LATENCY: 12ms<br>ENCRYPTION: ACTIVE<br>NODE: EARTH-01</div>
+    </section>
+    <section class="notice-wrap" id="noticeWrap"><div class="section-kicker">SYSTEM BROADCAST</div><div id="announcements" class="announcements"><span class="muted">正在连接公告频道…</span></div></section>
+    <section class="section search-section" id="search">
+      <div class="section-head"><div><div class="section-kicker">DISCOVER / SEARCH</div><h2>全站<span class="accent">搜索</span></h2><p>搜索社区动态、用户和活动。</p></div></div>
+      <form id="siteSearchForm" class="site-search-form"><input id="siteSearchInput" maxlength="80" minlength="2" placeholder="输入关键词…" required><button class="button primary" type="submit">搜索</button></form>
+      <div id="siteSearchResults" class="search-results" aria-live="polite"></div>
+    </section>
+    <section class="community section" id="feed">
+      <div class="section-head"><div><div class="section-kicker">CONNECT / CREATE / SHARE</div><h2>社区<span class="accent">广场</span></h2><p>发布你的想法，与世界产生连接。</p></div><button class="button primary" id="newPost">＋ 发布动态</button></div>
+      <div class="feed-layout"><div class="feed-main"><div id="postComposer" class="panel composer hidden"><h3>创建新动态</h3><input id="postTitle" maxlength="100" placeholder="给你的动态起个标题"><textarea id="postBody" maxlength="5000" placeholder="此刻，你想分享什么？"></textarea><label class="upload-label">添加图片 <input id="postImage" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><div id="uploadStatus" class="muted"></div><div class="form-actions"><button class="button ghost small" id="cancelPost">取消</button><button class="button primary small" id="submitPost">发布到网络</button></div></div><div id="posts" class="posts"><div class="empty">正在同步社区数据…</div></div></div>
+      <aside class="side"><div class="panel profile-panel" id="profilePanel"><div class="panel-label">YOUR IDENTITY</div><div class="avatar-large">?</div><h3>尚未连接身份</h3><p>登录后加入社区，发布动态并参与讨论。</p><button class="button outline full" id="sideAuth">登录 / 注册</button></div><div class="panel" id="notificationPanel"><div class="panel-label">NOTIFICATIONS <button id="refreshNotifications" class="text-btn">刷新</button></div><div id="notifications"><span class="muted">登录后查看通知。</span></div></div><div class="panel" id="leaderboardPanel"><div class="panel-label">TOP OPERATORS / 积分榜</div><div id="leaderboard"><span class="muted">正在读取排行榜…</span></div></div><div class="panel"><div class="panel-label">NETWORK STATUS</div><div class="status-row"><i class="online"></i> 主网络运行正常</div><div class="status-row"><i class="online"></i> 数据库连接待验证</div><div class="status-row"><i class="online"></i> 加密会话已启用</div></div><div class="side-quote">“未来不是等待被发现的，而是等待被创造的。”<small>— CYBER WORLD</small></div></aside></div>
+    </section>
+
+    <section class="section phase5-section" id="activities"><div class="section-head"><div><div class="section-kicker">MEET / SHARE / SCHEDULE</div><h2>社区<span class="accent">活动中心</span></h2><p>创建活动、直播预约或语音房间条目；当前版本提供预约与报名管理。</p></div><button class="button primary" id="createRoom">＋ 创建房间</button></div><div id="rooms" class="phase5-grid"><div class="empty">正在读取活动…</div></div></section>
+    <section class="section phase5-section" id="shop"><div class="section-head"><div><div class="section-kicker">EARN / REDEEM / COLLECT</div><h2>积分<span class="accent">商城</span></h2><p>使用社区积分兑换个人主题与徽章，不涉及真实货币。</p></div><button class="button outline" id="myInventory">我的背包</button></div><div id="shopItems" class="phase5-grid"><div class="empty">正在读取商品…</div></div></section>
+    <section class="section phase5-section" id="assistant"><div class="section-kicker">CYBER SUPPORT NODE</div><h2>社区<span class="accent">助手</span></h2><p>基础版规则问答，不调用外部 AI 服务，也不会把问题发送给第三方。</p><div class="assistant-box"><div id="assistantAnswer" class="assistant-answer">你好！可以问我如何注册、获取积分、兑换商品或创建活动。</div><form id="assistantForm"><input id="assistantInput" maxlength="500" placeholder="输入你的问题…" required><button class="button primary small">发送</button></form></div></section>
+    <section class="about section" id="about"><div class="section-kicker">BEYOND THE REALITY</div><h2>不止是一个社区。<br><span class="accent">而是一种可能。</span></h2><p>CYBER WORLD 是一个属于每个人的数字空间。在这里表达、创造、探索，并与志同道合的人建立连接。</p><div class="feature-grid"><article class="feature"><b>01 / EXPLORE</b><h3>探索未知</h3><p>发现不同的观点、灵感与数字世界。</p></article><article class="feature"><b>02 / CONNECT</b><h3>连接彼此</h3><p>用动态、评论和点赞，让交流真正发生。</p></article><article class="feature"><b>03 / CREATE</b><h3>创造未来</h3><p>把想法分享出来，让它成为改变的起点。</p></article></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">C</span> CYBER WORLD</a><span>© <span id="year"></span> CYBER WORLD · ALL SYSTEMS NOMINAL</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <div class="modal hidden" id="authModal"><div class="modal-card"><button class="close" id="closeModal">×</button><div class="section-kicker">IDENTITY ACCESS</div><h2 id="authTitle">连接你的身份</h2><div class="tabs"><button class="tab active" data-mode="login">登录</button><button class="tab" data-mode="register">注册</button></div><form id="authForm"><label id="identityLabel">用户名或邮箱</label><input id="identity" autocomplete="username" required placeholder="输入用户名或邮箱"><div id="usernameGroup" class="hidden"><label>用户名</label><input id="username" autocomplete="username" placeholder="3-24位字符"></div><div id="emailGroup" class="hidden"><label>邮箱</label><input id="email" type="email" autocomplete="email" placeholder="name@example.com"></div><label>密码</label><input id="password" type="password" minlength="10" autocomplete="current-password" required placeholder="至少10位"><button class="button primary full" type="submit" id="authSubmit">登录</button><p id="authMessage" class="form-message"></p></form><small class="modal-note">首位注册用户将自动成为站长，请妥善保管账号。</small></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="/app.js" defer></script>
+</body></html>
